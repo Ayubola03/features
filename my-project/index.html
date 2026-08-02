@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akintunde Ayub | Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<nav class="bg-white shadow-md fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex justify-between items-center h-16">
+
+            <h1 class="text-2xl font-bold text-blue-600">
+                Ayub
+            </h1>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600">Home</a>
+                <a href="#about" class="hover:text-blue-600">About Me</a>
+                <a href="#contact" class="hover:text-blue-600">Contact</a>
+            </div>
+
+            <!-- Mobile Button -->
+            <button id="menu-btn" class="md:hidden">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor"
+                    stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="menu" class="hidden md:hidden pb-4">
+            <a href="#home" class="block py-2">Home</a>
+            <a href="#about" class="block py-2">About Me</a>
+            <a href="#contact" class="block py-2">Contact</a>
+        </div>
+
+    </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="pt-28 min-h-screen flex items-center">
+
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+<div>
+<h2 class="text-5xl font-bold leading-tight">
+Hello, I'm
+<span class="text-blue-600">Akintunde Ayub</span>
+</h2>
+
+<p class="mt-6 text-gray-600 text-lg">
+Frontend Web Developer specializing in HTML, CSS,
+JavaScript and React. I build responsive,
+modern and user-friendly websites.
+</p>
+
+<a href="#contact"
+class="inline-block mt-8 bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700">
+Contact Me
+</a>
+
+</div>
+
+<div class="flex justify-center">
+<img src="your-image.jpg"
+alt="Profile"
+class="rounded-full w-80 h-80 object-cover shadow-2xl">
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+<section id="about" class="py-20 bg-white">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center mb-10">
+About Me
+</h2>
+
+<p class="text-center text-gray-600 text-lg leading-8">
+I'm a passionate Frontend Web Developer with experience
+building responsive websites using HTML, CSS,
+Tailwind CSS, JavaScript, and React.
+I enjoy creating beautiful interfaces and
+bringing ideas to life through code.
+</p>
+
+<!-- Skills Section -->
+<section class="py-20 bg-gray-100">
+
+    <div class="max-w-6xl mx-auto px-6">
+
+        <h2 class="text-4xl font-bold text-center mb-4">
+            My Skills
+        </h2>
+
+        <p class="text-center text-gray-600 mb-12">
+            Technologies I use to build modern and responsive websites.
+        </p>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+
+            <!-- HTML -->
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center hover:scale-105 duration-300">
+                <i class="devicon-html5-plain colored text-7xl"></i>
+                <h3 class="mt-4 text-xl font-semibold">HTML5</h3>
+            </div>
+
+            <!-- CSS -->
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center hover:scale-105 duration-300">
+                <i class="devicon-css3-plain colored text-7xl"></i>
+                <h3 class="mt-4 text-xl font-semibold">CSS3</h3>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center hover:scale-105 duration-300">
+                <i class="devicon-javascript-plain colored text-7xl"></i>
+                <h3 class="mt-4 text-xl font-semibold">JavaScript</h3>
+            </div>
+
+            <!-- React -->
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center hover:scale-105 duration-300">
+                <i class="devicon-react-original colored text-7xl"></i>
+                <h3 class="mt-4 text-xl font-semibold">React</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-20">
+
+<div class="max-w-4xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center mb-10">
+Contact Me
+</h2>
+
+<div class="bg-white shadow-lg rounded-xl p-8">
+
+<p class="mb-4 text-lg">
+📧 Email:
+<a href="mailto:ayubola03@gmail.com"
+class="text-blue-600">
+ayubola03@gmail.com
+</a>
+</p>
+
+<p class="mb-4 text-lg">
+📱 Phone:
+<a href="tel:08134990435"
+class="text-blue-600">
+08134990435
+</a>
+</p>
+
+<p class="text-lg">
+💬 WhatsApp:
+<a href="https://wa.me/2348134990435"
+class="text-blue-600">
+Chat on WhatsApp
+</a>
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-6 text-center">
+© 2026 Akintunde Ayub. All Rights Reserved.
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const menu = document.getElementById("menu");
+
+menuBtn.addEventListener("click", () => {
+menu.classList.toggle("hidden");
+});
+</script>
+
+</body>
+</html>
